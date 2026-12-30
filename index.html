@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ملف أعمالي | Portfolio</title>
-  <meta name="description" content="ملفي الشخصي والأعمال - Portfolio" />
+  <title>أُبي وفيق مرهج | ملف الأعمال الهندسية</title>
+  <meta name="description" content="ملف الأعمال المهنية والهندسية - Network & Systems Engineer" />
   <style>
     :root {
       --primary: #1a365d;
@@ -15,11 +15,7 @@
       --muted: #718096;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
@@ -31,27 +27,15 @@
 
     header {
       background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: white;
+      color: #fff;
       padding: 2.5rem 1.5rem;
       text-align: center;
     }
 
-    header h1 {
-      font-size: 1.9rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-    }
+    header h1 { font-size: 1.85rem; font-weight: 700; margin-bottom: 0.35rem; }
+    header p { opacity: 0.92; font-size: 1.02rem; }
 
-    header p {
-      opacity: 0.9;
-      font-size: 1.05rem;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 1.5rem;
-    }
+    .container { max-width: 980px; margin: 0 auto; padding: 1.5rem; }
 
     .card {
       background: var(--card);
@@ -75,62 +59,35 @@
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      padding: 0.55rem 1.1rem;
+      padding: 0.55rem 1.15rem;
       border-radius: 8px;
       font-size: 0.95rem;
       font-weight: 600;
       text-decoration: none;
       transition: all 0.2s ease;
-      border: none;
-      cursor: pointer;
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: white;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary);
-      transform: translateY(-1px);
-    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--primary); }
 
     .btn-outline {
-      background: white;
+      background: #fff;
       color: var(--primary);
       border: 1.5px solid var(--accent);
     }
+    .btn-outline:hover { background: var(--accent); color: #fff; }
 
-    .btn-outline:hover {
-      background: var(--accent);
-      color: white;
-    }
+    .pdf-wrapper { width: 100%; height: 85vh; min-height: 600px; background: #e2e8f0; }
+    .pdf-wrapper iframe { width: 100%; height: 100%; border: none; }
 
-    .pdf-wrapper {
-      width: 100%;
-      height: 85vh;
-      min-height: 600px;
-      background: #e2e8f0;
-    }
-
-    .pdf-wrapper iframe,
-    .pdf-wrapper embed,
-    .pdf-wrapper object {
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
-
-    .fallback {
+    .mobile-note {
       display: none;
       text-align: center;
-      padding: 3rem 1.5rem;
+      padding: 1rem 1.25rem;
+      font-size: 0.92rem;
       color: var(--muted);
-    }
-
-    .fallback a {
-      color: var(--accent);
-      font-weight: 600;
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
     }
 
     footer {
@@ -139,72 +96,50 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
+    footer a { color: var(--accent); text-decoration: none; }
 
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    @media (max-width: 640px) {
-      header h1 {
-        font-size: 1.5rem;
-      }
-      .pdf-wrapper {
-        height: 70vh;
-        min-height: 450px;
-      }
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.45rem; }
+      .pdf-wrapper { display: none; }
+      .mobile-note { display: block; }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>ملفي الشخصي والأعمال</h1>
-    <p>Portfolio &amp; Resume</p>
+    <h1>أُبي وفيق مرهج</h1>
+    <p>Network &amp; Systems Engineer | IT Infrastructure Specialist</p>
   </header>
 
   <div class="container">
     <div class="card">
       <div class="toolbar">
-        <a class="btn btn-primary" href="portfolio.pdf" download>
+        <a class="btn btn-primary" href="./portfolio.pdf" download="Obai-Mrhg-Portfolio.pdf">
           ⬇ تحميل ملف PDF
         </a>
-        <a class="btn btn-outline" href="portfolio.pdf" target="_blank" rel="noopener">
+        <a class="btn btn-outline" href="./portfolio.pdf" target="_blank" rel="noopener noreferrer">
           ↗ فتح في تبويب جديد
         </a>
       </div>
 
       <div class="pdf-wrapper">
-        <!-- محاولة عرض الـ PDF مباشرة -->
         <iframe
-          src="portfolio.pdf#toolbar=1&navpanes=0&scrollbar=1"
-          title="Portfolio PDF"
-          type="application/pdf"
+          src="./portfolio.pdf#toolbar=1&navpanes=0&scrollbar=1"
+          title="ملف الأعمال PDF"
         ></iframe>
       </div>
 
-      <div class="fallback" id="fallback">
-        <p>المتصفح لا يدعم عرض ملفات PDF مباشرة.</p>
-        <p>
-          <a href="portfolio.pdf" target="_blank">اضغط هنا لفتح أو تحميل الملف</a>
-        </p>
+      <div class="mobile-note">
+        على شاشات الهاتف يُفضّل استخدام زر <strong>فتح في تبويب جديد</strong> أو <strong>تحميل ملف PDF</strong> لعرض الملف بوضوح.
       </div>
     </div>
   </div>
 
   <footer>
     <p>
-      صُمم ليُرفع على GitHub Pages · 
-      <a href="https://pages.github.com" target="_blank" rel="noopener">كيف تفعّل GitHub Pages؟</a>
+      <a href="https://github.com/obaimrhgsn94-a11y/Obaimrhg" target="_blank" rel="noopener noreferrer">مستودع GitHub</a>
+      · Obai.mrhgsn.94@gmail.com
     </p>
   </footer>
-
-  <script>
-    // إظهار رسالة بديلة إذا فشل تحميل الـ iframe (اختياري)
-    const iframe = document.querySelector("iframe");
-    iframe.addEventListener("error", () => {
-      document.getElementById("fallback").style.display = "block";
-      iframe.style.display = "none";
-    });
-  </script>
 </body>
 </html>
